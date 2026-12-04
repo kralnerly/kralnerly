@@ -4,16 +4,19 @@
   </a>
 </p>
 
+Merhaba, ben Ahmet. Kurucusu olduğum [RPP Agency](https://rpp.agency) ile işletmelere web sitesi, Google Haritalar SEO ve reklam hizmeti veriyorum.
+
 ```js
-const rpp = {
-  ajans: "RPP Agency",
-  hizmetler: ["Google Haritalar SEO", "Web Tasarım", "Google Ads", "GEO"],
-  site: "https://rpp.agency",
+const kralnerly = {
+  rol: "RPP Agency kurucusu",
+  odak: ["Web tasarım", "Google Haritalar SEO", "Google Ads", "GEO"],
+  acikKaynak: "tr.react.dev çevirileri",
 };
 ```
 
 <p align="center">
   <a href="https://rpp.agency"><b>rpp.agency</b></a> ·
+  <a href="https://github.com/rpp-agency"><b>@rpp-agency</b></a> ·
   <a href="https://www.linkedin.com/in/wcelebiw/"><b>LinkedIn</b></a>
 </p>
 
